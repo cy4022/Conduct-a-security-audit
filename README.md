@@ -1,18 +1,18 @@
 # Botium Toys: Internal Security Audit
 
-An internal IT security audit conducted as part of the Google Cybersecurity Certificate (Manage Security Risks). This project evaluates Botium Toys' current security posture, identifies potential risks and compliance gaps, and maps them against the NIST Cybersecurity Framework (NIST CSF).
+This was an internal IT security audit as part of the Google Cybersecurity Certificate (Manage Security Risks). The project looks at Botium Toys' current security position, identifies any potential risks and compliance gaps, and maps those findings against the NIST Cybersecurity Framework (NIST CSF).
 
 ## Project Overview
 
-Botium Toys is a growing U.S. business with a single physical location (office, storefront, and warehouse) and an expanding international online market. As online operations scale, the IT department requested an internal audit to assess infrastructure security, business continuity, and regulatory compliance for online payments and EU business operations.
+Botium Toys is a growing US company with one physical location (office, store, and warehouse) and a rapidly expanding international online market. As a result of the growth of the online business, the IT department has requested an internal audit to look at the security of the infrastructure, business continuity, and compliance with regard to online payments and EU business.
 
 ## Objectives
 
-- Evaluate assets currently managed by the IT department.
-- Assess potential threats, risks, and vulnerabilities affecting critical assets.
-- Review existing security controls against standard control categories.
-- Check alignment with compliance best practices, including online payment processing and European Union regulations.
-- Provide actionable recommendations to strengthen the company's security posture.
+- Look at the assets that the IT department is currently looking after.
+- Assess the potential threats, risks, and vulnerabilities to critical assets.
+- Review the existing security controls against the standard control categories.
+- Check alignment with compliance best practice (online payment processing, EU regulations, etc.).
+- Provide some concrete recommendations to improve the company's security position.
 
 ## Framework and Documents Reviewed
 
@@ -24,18 +24,18 @@ Botium Toys is a growing U.S. business with a single physical location (office, 
 ## Key Focus Areas
 
 ### 1. Asset and Risk Assessment
-Reviewed the inventory of IT-managed assets and analyzed the risk assessment findings to understand exposure for customers, employees, and business operations.
+The IT managed asset inventory was reviewed and the risk assessment findings were assessed to determine the exposure to customers, employees, and the business as a whole.
 
 ### 2. Controls Evaluation
-Evaluated administrative, technical, and physical controls using the controls checklist to determine whether each safeguard is currently implemented.
+Administrative, technical, and physical controls were assessed using the controls checklist to ascertain whether each safeguard is in place.
 
 ### 3. Compliance Best Practices
-Checked adherence to regulatory requirements related to:
+Adherence to regulatory requirements was assessed in relation to:
 - Internal and online payment processing
 - Data privacy and cross-border operations in the EU
 
 ### 4. Recommendations
-Documented practical remediation steps to help the IT manager address identified gaps and reduce the likelihood of security incidents or regulatory fines.
+Practical remediation actions were documented to assist the IT manager in dealing with the gaps identified and in reducing the probability of a security incident or a regulatory fine.
 
 ## Repository Contents
 
@@ -46,8 +46,8 @@ Documented practical remediation steps to help the IT manager address identified
 ## How to Use This Audit
 
 1. Open the completed Controls and Compliance Checklist.
-2. Review each control category marked Yes or No.
-3. Refer to the recommendations section for prioritized next steps to improve Botium Toys' security posture.
+2. Go through each control category and decide whether it is Yes or No.
+3. See the Recommendations section for the prioritised next steps to improve Botium Toys' security posture.
 
 ## Skills Demonstrated
 
